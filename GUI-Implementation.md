@@ -25,4 +25,19 @@ If the text which was typed exceeds the size of the text box as assigned by defa
 This class is the main class of GUI, containing most of its logic and functionality.
 
 ### init()
-This function is the wrapper function for the GUI class, serving as the bridge between graphAlgo and GUI, creating an instance of the GUI class
+This function is the wrapper function for the GUI class, serving as the bridge between graphAlgo and GUI, creating an instance of the GUI class and calling its init method.
+
+### normalize x/y()
+These two functions perform the same role for the two axes. Given current size of the screen and the size of a min and max position values of nodes, they scale the positions of nodes to fully fill all available space.
+
+### distance()
+A function to calculate the distance between 2 points on a 2D space.
+
+### get_away_from_edge_of_screen()
+This function performs the role of keeping the labels of nodes away from the edges of the screen, thus overlapping and going outside the visible area.
+
+### drawArrowForEdge()
+The function to draw an arrowhead given the source and destination points of the arrow-to-be. This is done by drawing a small rectangle on top of the destination point in the direction where it is supposed to be pointing.
+
+### quadratic()
+The function to help solve quadratic equations. Given the A, B, C values as in the well known equation, the function returns the two values which are the result of said equation.
