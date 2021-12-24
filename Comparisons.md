@@ -1,4 +1,4 @@
-As this is the second implementation (in Python) of these algorithms we have made after the previous assignment in Java, the next logical step would be to compare the two program and their performances. The comparison between the two implementations has been done on four algorithms: Load & Save, Shortest Path, Center Point and TSP. these four algorithms were run on four different graphs (containing 48, 1,000, 10,000, 100,000 vertices respectively). For the sake of the comparison, the same input (different for each algorithm) was given to all algorithms on both implementations (the input nodes can be seen in brackets in the tables below).
+As this is the second implementation (in Python) of these algorithms we have made after the previous assignment in Java, the next logical step would be to compare the two program and their performances. The comparison between the two implementations has been done on four algorithms: Load & Save, Shortest Path, Center Point and TSP. these four algorithms were run on four different graphs (containing 48, 1,000, 10,000, 100,000 vertices respectively). For the sake of the comparison, the same input (different for each algorithm) was given to all algorithms on both implementations (the input nodes can be seen in brackets in the tables below). All runtimes are in seconds, unless specified otherwise.
 
 #### The tests have been made on a PC with the following characteristics::
 * RAM Memory: 16.0 GB 3200 MHz
@@ -6,7 +6,6 @@ As this is the second implementation (in Python) of these algorithms we have mad
 * System: windows 10 pro, version: 21H1, OS build: 19043.1415
 * System type: 64-bit 
 
-All runtimes are in seconds, unless specified otherwise.
 
 ### A5 (48 Vertices)
 |Implementation          | Load & Save            | Shortest_Path(2,30)    |  Center            | TSP (1,10,11,20,13)|
