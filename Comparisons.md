@@ -2,9 +2,10 @@
 The comparison will be on 4 different directed weighted grapha (1000, 10000, 100000, A5.json) between 2 implementations: our implementation in Python and our implementation in java._ _**
 
 #### Tested on:
-* RAM Memory: 
-* Processor: 
-* System:
+* RAM Memory: 16.0 GB
+* Processor: Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
+* System: windows 10 pro, version: 21H1, OS build: 19043.1415
+* System type: 64-bit 
 
 ### 1000 Nodes
 
