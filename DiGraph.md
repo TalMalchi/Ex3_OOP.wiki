@@ -5,8 +5,8 @@ The GraphInterface is implemented in DiGraph class: This class represents a dire
 Each graph has vertexes- that implemented by class NodeData (each vertex has position), and edges. 
 Each edge has a source node and a destination node, which means this edge creates a path from source to destination.
 Every edge has a weight that represents the "cost" of using this edge during a path.
-The edges represent by a dictionry. 
 
+The edges represent by a dictionry --> {src{dest: weight}}
 
 ### v_size():
 returns the number of vertices in this graph.
