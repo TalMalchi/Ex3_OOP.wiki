@@ -15,16 +15,16 @@ The comparison will be on 4 different directed weighted grapha (1000, 10000, 100
      
 
 ### 10,000 Nodes
-|Implementation          | Load &save             | Shortest_Path          |  Center            | TSP                |
+|Implementation          | Load &save             | Shortest_Path (31,8,2,6)|  Center            | TSP(33,675,123,7,654,677) |
 | ---------------------- | ---------------------- | ---------------------- | --------------     | ------------------ |
-|Java                    | 1.139                   | 0.987                  | 27 min,34 sec      | 4.747             |              
-|Python                  | 0.389                  | 1.39                   | --                 | --                 |
+|Java                    | 1.139                  | 0.987                  | 27 min,34 sec      | 4.747             |              
+|Python                  | 0.389                  | 1 min 39 sec           | --                 | --                 |
  
 ### 100,000 Nodes
-|Implementation          | Load &save             | Shortest_Path          |  Center            | TSP                |
+|Implementation          | Load &save             | Shortest_Path (31,8,2,6)|  Center            | TSP(33,675,123,7,654,677)  |
 | ---------------------- | ---------------------- | ---------------------- | --------------     | ------------------ |
-|Java                    | -----                  | 71                     | TimeOut            | 21 min, 31 sec     |              
-|Python                  | 0.914                  | 0.996                  | ---                | ---                |
+|Java                    | 15.157                 | 71                     | TimeOut            | 21 min, 31 sec     |              
+|Python                  |7.184                   | 0.996                  | ---                | ---                |
 
 ### A5.json
 |Implementation          | Load &save             | Shortest_Path(2,30)    |  Center            | TSP (1,10,11,20,13)|
