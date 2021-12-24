@@ -13,21 +13,21 @@ As this is the second implementation (in PYthon) of these algorithms we have mad
 |Python                  | 0.0914                 | 0.02                   | 0.094              | 0.022              |
 
 
-### 1000 Nodes
+### 1000 Vertices
 |Implementation          | Load & Save             | Shortest_Path(31,8,2,6) |  Center            | TSP (33,675,123,7,654,677)|                
 | ---------------------- | ----------------------  | ----------------------  | --------------     | ------------------       |
 |Java                    | 0.3                     | 0.222                   | 2.09               | 0.344                    |              
 |Python                  | 0.024                   | 0.623                   | --                 | 5.837                    |              
      
 
-### 10,000 Nodes
+### 10,000 Vertices
 |Implementation          | Load & Save            | Shortest_Path (31,8,2,6)|  Center            | TSP (33,675,123,7,654,677) |
 | ---------------------- | ---------------------- | ----------------------  | --------------     | ------------------        |
 |Java                    | 1.139                  | 0.987                   | 27 min 34 sec      | 4.747                     |              
 |Python                  | 0.389                  | 1 min 39 sec            | 10 min 23 sec      | 13 min 53 sec             |
  
 
-### 100,000 Nodes
+### 100,000 Vertices
 |Implementation          | Load & Save            | Shortest_Path (31,8,2,6)|  Center            | TSP (33,675,123,7,654,677)  |
 | ---------------------- | ---------------------- | ---------------------- | --------------      | ------------------         |
 |Java                    | 15.157                 | 71                     | Timeout             | 21 min, 31 sec             |              
