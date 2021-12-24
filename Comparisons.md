@@ -10,20 +10,20 @@ The comparison will be on 4 different directed weighted grapha (1000, 10000, 100
 
 |Implementation          | Load &save             | Shortest_Path          |  Center            | TSP                |
 | ---------------------- | ---------------------- | ---------------------- | --------------     | ------------------ |
-|Java                    | ----                  | 0.222                  | 2.09              | 2.09               |              
+|Java                    | ----                  | 0.222                  | 2.09              | 0.344               |              
 |Python                  | 0.914                  | 0.996                  | 0.987              | 27 min, 34 sec     |              
      
 
 ### 10,000 Nodes
 |Implementation          | Load &save             | Shortest_Path          |  Center            | TSP                |
 | ---------------------- | ---------------------- | ---------------------- | --------------     | ------------------ |
-|Java                    | ----                  | 0.987                  | 27 min,34 sec              | 2.09               |              
+|Java                    | ----                  | 0.987                  | 27 min,34 sec              | 4.747               |              
 |Python                  | 0.914                  | 0.996                  | 0.987              | 27 min, 34 sec     |
 
 ### 100,000 Nodes
 |Implementation          | Load &save             | Shortest_Path          |  Center            | TSP                |
 | ---------------------- | ---------------------- | ---------------------- | --------------     | ------------------ |
-|Java                    | -----                  | 71                  | TimeOut              | 2.09               |              
+|Java                    | -----                  | 71                  | TimeOut              | 21 min, 31 sec               |              
 |Python                  | 0.914                  | 0.996                  | 0.987              | 27 min, 34 sec     |
 
 ### A5.json
