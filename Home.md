@@ -1,7 +1,4 @@
-_**OOP Course: Assignment 3:**_
-
-Welcome to the Ex3_OOP wiki!
-
+# OOP Course: Assignment 3: Directed Weighted Graphs
 
 Preface
 In this assigment, we were tasked to recreate our work from the previous assignment (written in JAVA) to Python. Again, our task is to create a program to save, load, and perform various other different actions on directed weighted graphs. In addition, the graph has to have a UI to present it to the user.
