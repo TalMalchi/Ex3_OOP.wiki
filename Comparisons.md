@@ -17,7 +17,7 @@ As this is the second implementation (in Python) of these algorithms we have mad
 |Implementation          | Load & Save             | Shortest_Path(31,8,2,6) |  Center            | TSP (33,675,123,7,654,677)|                
 | ---------------------- | ----------------------  | ----------------------  | --------------     | ------------------       |
 |Java                    | 0.3                     | 0.222                   | 2.09               | 0.344                    |              
-|Python                  | 0.024                   | 0.623                   | --                 | 5.837                    |              
+|Python                  | 0.024                   | 0.623                   | 10 min 1 sec       | 5.837                    |              
      
 
 ### 10,000 Vertices
@@ -28,7 +28,7 @@ As this is the second implementation (in Python) of these algorithms we have mad
  
 
 ### 100,000 Vertices
-|Implementation          | Load & Save            | Shortest_Path (31,8,2,6)|  Center            | TSP (33,675,123,7,654,677)  |
+|Implementation          | Load & Save            | Shortest_Path (31,8,2,6)|  Center            | TSP (33,675,123,7,654,677) |
 | ---------------------- | ---------------------- | ---------------------- | --------------      | ------------------         |
 |Java                    | 15.157                 | 71                     | Timeout             | 21 min, 31 sec             |              
 |Python                  |7.184                   | Timeout                | Timeout             |                            |
