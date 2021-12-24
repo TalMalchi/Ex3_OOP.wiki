@@ -15,3 +15,5 @@ To test the correctness of the program and its functions, several tests were run
 comparisons:
 In this Part, we were required to make a comparison of running time between implementations in Python and Java. The results show the running times between 4 different directed weighted graphs and 4 different algorithms.
 You can see the results here!
+
+Note: a requirements file has been added to the repository, so that running the program can be done with less hassle.
