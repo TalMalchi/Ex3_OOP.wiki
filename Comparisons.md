@@ -6,6 +6,8 @@ As this is the second implementation (in Python) of these algorithms we have mad
 * System: windows 10 pro, version: 21H1, OS build: 19043.1415
 * System type: 64-bit 
 
+All runtimes are in seconds, unless specified otherwise.
+
 ### A5 (48 Vertices)
 |Implementation          | Load & Save            | Shortest_Path(2,30)    |  Center            | TSP (1,10,11,20,13)|
 | ---------------------- | ---------------------- | ---------------------- | --------------     | ------------------ |
