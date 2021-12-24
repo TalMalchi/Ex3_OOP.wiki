@@ -10,7 +10,7 @@ The comparison will be on 4 different directed weighted grapha (1000, 10000, 100
 
 |Implementation          | Load &save             | Shortest_Path          |  Center            | TSP                |
 | ---------------------- | ---------------------- | ---------------------- | --------------     | ------------------ |
-|Java                    | 0.215                  | 0.211                  | 0.222              | 2.09               |              
+|Java                    | ----                  | 0.222                  | 2.09              | 2.09               |              
 |Python                  | 0.914                  | 0.996                  | 0.987              | 27 min, 34 sec     |              
      
 
