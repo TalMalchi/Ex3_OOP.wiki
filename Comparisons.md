@@ -31,7 +31,7 @@ As this is the second implementation (in Python) of these algorithms we have mad
 |Implementation          | Load & Save            | Shortest_Path (31,8,2,6)|  Center            | TSP (33,675,123,7,654,677) |
 | ---------------------- | ---------------------- | ---------------------- | --------------      | ------------------         |
 |Java                    | 15.157                 | 71                     | Timeout             | 21 min, 31 sec             |              
-|Python                  |7.184                   | Timeout                | Timeout             |                            |
+|Python                  |7.184                   | Timeout                | Timeout             | Timeout                    |
 
 
 
