@@ -1,14 +1,14 @@
 This class was implemented using a parent class "GraphAlgoInterface", which was received as part of the assignment. The purpose of this class is to implement different algorithms (to be momentarily described) which can be used by a weighted directed graph. The more basic methods of the class shall not be described as insignificant.
 
+## Basic Algorithms
 ### load_from_json():
 Most of the graphs on which we have worked were taken from a json file, representing the vertices and the edges of the graph. This function loads and saves a graph (receiving a relative path to the json file) into an instance of the class. Examples of json files can be seen in the "data" directory of the repository.
 
 ### save_to_json():
-Conversely to the previous function, this function's purpose is to save a graph to a json file of the same format as the one received, for the purposes of reusability.
+Conversely to the previous function, this function's purpose is to save a graph to a json file of the same format as the one received, for the purposes of reusability.<br>
 
-
-<br><br><br>
-These following algorithms use [Dijkstra's Algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm). Although this algorithm has the same runtime complexity as the [Floyd–Warshall Algorithm](https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm), it has a much better space complexity, which could be crucial when dealing with large graphs.
+## More complex Algorithms
+The following following algorithms use [Dijkstra's Algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm). Although this algorithm has the same runtime complexity as the [Floyd–Warshall Algorithm](https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm), it has a much better space complexity, which could be crucial when dealing with large graphs.
 
 ### Shortest Path Distance & Shortest Path:
 The first slightly less trivial function is the finding the shortest path between two nodes which are received as input. The shortest path is to be determined using weights of edges passed, rather than their amount. This is done using the the algorithm mentioned above, as it is exactly its purpose.
