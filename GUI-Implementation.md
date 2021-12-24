@@ -41,3 +41,18 @@ The function to draw an arrowhead given the source and destination points of the
 
 ### quadratic()
 The function to help solve quadratic equations. Given the A, B, C values as in the well known equation, the function returns the two values which are the result of said equation.
+
+### display_temp_text()
+The function to display a text which is received as input to the screen at given coordinates. As implemented, the text should always be back on white background  (could easily be adapted to work otherwise). The function returns the timestamp of when the text was displayed (used to show the text for n number of seconds).
+
+### draw_graph_nodes()
+A function to plot all vertices of the graph to the screen as black full circles, as well as the name of each node (its ID) beside it on the graph.
+
+### draw_one_edge()
+A function to draw a single edge of the graph, given its source and destination coordinates. The edge shall be an arrow (as it is a directed graph). The plotting is done by normalizing the coordinates received, plotting the line, and plotting the arrow. As we do not want the arrow to be inside the the node itself, thus making it visually unpleasant, we have decided to shorten the length of the edge by the radius of the node, thus the arrow to point at the node while beside it.
+
+### draw_graph_edges()
+A function to iterate over all graph edges and call the function to plot them.
+
+### init_gui()
+The main function of the class. It contains the logic of the GUI, the initialization of relevant instances of various classes, the timer from which the graph is redrawn after a certain number of seconds had passed (the temporary texts and markings are removed), as well as the while loop of the GUI (from which the checks for events are performed, as well as the actions taken upon a certain event).
