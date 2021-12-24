@@ -1,3 +1,5 @@
+[![GUI Presentation](https://img.youtube.com/vi/_WQcKC-WY7I/0.jpg)](https://www.youtube.com/watch?v=_WQcKC-WY7I)
+
 After running the plot_graph() method of the GraphAlgo instance, the GUI is shown on the screen. Below, we shall describe how to use this GUI, although it should not be difficult to figure out for most users, as most of the actions needed to be taken are described on the GUI itself.<br><br>
 
 Upon the appearance of the GUI, the graph from the instance of GraphAlgo is displayed, along with several buttons on the top left hand corner of the screen, as can be seen above:
