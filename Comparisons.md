@@ -34,6 +34,4 @@ As this is the second implementation (in Python) of these algorithms we have mad
 |Java                    | 15.157                 | 71                     | Timeout             | 21 min, 31 sec             |              
 |Python                  |7.184                   | Timeout                | Timeout             | Timeout                    |
 
-
-
-
+In general, we can surmise that despite its simplicity in terms of amount of code, Python has turned out to be much less time efficient than Java.
