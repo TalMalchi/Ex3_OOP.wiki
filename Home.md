@@ -14,9 +14,6 @@ The class diagram UML is presented below, or its code may be seen in the tests f
 ## Tests and Performance
 To test the correctness of the program and its functions, several tests were run, which included, beyond the basic tests, a comparison test between the outputs of this program and the program written in Java, for those tests which are difficult to compute by hand. A detailed comparison between the two sets of algorithms, including runtime comparisons, can be viewed here.
 
-## Comparisons:
-In this Part, we were required to make a comparison of running time between implementations in Python and Java. The results show the running times between 4 different directed weighted graphs and 4 different algorithms.
-You can see the results here!
 
 ### Tests run from the received main function:
 #### Check2():
