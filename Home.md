@@ -7,12 +7,12 @@ Note: a requirements.txt file has been added to the repository, so that running 
 
 
 ## Classes and Algorithms
-We received several abstract classes to implement (as if interfaces in Java), as well as some json files to test the algorithms on. The graph is to be built from json and be able to be written to json. The UML of class structure is shown below. To view the explanation on how each algorithm is implemented, click here.<br>
+We received several abstract classes to implement (as if interfaces in Java), as well as some json files to test the algorithms on. The graph is to be built from json and be able to be written to json. The UML of class structure is shown below. An Explanation on how each algorithm is implemented, can be viewed in the corresponding page in the wiki.<br>
 The class diagram UML is presented below, or its code may be seen in the tests folder.<br>
 ![link](https://github.com/TalMalchi/Ex3_OOP/blob/main/tests/ClassDiagram.png)
 
 ## Tests and Performance
-To test the correctness of the program and its functions, several tests were run, which included, beyond the basic tests, a comparison test between the outputs of this program and the program written in Java, for those tests which are difficult to compute by hand. A detailed comparison between the two sets of algorithms, including runtime comparisons, can be viewed here.
+To test the correctness of the program and its functions, several tests were run, which included, beyond the basic tests, a comparison test between the outputs of this program and the program written in Java, for those tests which are difficult to compute by hand. A detailed comparison between the two sets of algorithms, including runtime comparisons, can be viewed in the corresponding page in the wiki.
 
 
 ### Tests run from the received main function:
