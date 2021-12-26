@@ -8,7 +8,7 @@ Note: a requirements.txt file has been added to the repository, so that running 
 
 ## Classes and Algorithms
 We received several abstract classes to implement (as if interfaces in Java), as well as some json files to test the algorithms on. The graph is to be built from json and be able to be written to json. The UML of class structure is shown below. To view the explanation on how each algorithm is implemented, click here.<br>
-The class diagram UML is presented below, or its code may be seen in the tests folder<br>
+The class diagram UML is presented below, or its code may be seen in the tests folder.<br>
 ![link](https://github.com/TalMalchi/Ex3_OOP/blob/main/tests/ClassDiagram.png)
 
 ## Tests and Performance
