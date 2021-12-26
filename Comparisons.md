@@ -25,7 +25,7 @@ As this is the second implementation (in Python) of these algorithms we have mad
 |Implementation          | Load & Save            | Shortest_Path (31,8,2,6)|  Center            | TSP (33,675,123,7,654,677) |
 | ---------------------- | ---------------------- | ----------------------  | --------------     | ------------------        |
 |Java                    | 1.139                  | 0.987                   | 27 min 34 sec      | 4.747                     |              
-|Python                  | 0.389                  | 1 min 39 sec            | 10 min 23 sec      | 13 min 53 sec             |
+|Python                  | 0.389                  | 1 min 39 sec            | Timeout            | 13 min 53 sec             |
  
 
 ### 100,000 Vertices
