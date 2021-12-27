@@ -36,4 +36,5 @@ As this is the second implementation (in Python) of these algorithms we have mad
 
 In general, we can surmise that despite its simplicity in terms of amount of code, Python has turned out to be much less time efficient than Java.<br>
 This can be perfectly seen if one were to plot a line graph to symbolize the data. For example below we have plotted the line graphs for Java and Python algorithms on the 1000 Nodes graph. At first glance, they seem very similar, but if only we were to look at the axis scale, we can see right away that it is in no way so. The Python algorithms run much slower than the ones in Java.<br>
-![Comparison](https://prnt.sc/24s2t9b)
+<img src="https://github.com/TalMalchi/Ex3_OOP/blob/main/tests/Screenshot_2.png" width="600">
+<img src="https://github.com/TalMalchi/Ex3_OOP/blob/main/tests/Screenshot_3.png" width="600">
